@@ -101,6 +101,57 @@ import { ViewsManager } from "web-views_manager";
 
 const FORCE_PAGES_LOADED_TIMEOUT = 10000; // ms
 
+// Keyboard-shortcut text shown in toolbar tooltips (see the `{ $shortcut }`
+// messages in l10n/en-US/viewer.ftl). Deliberately supplied as an l10n
+// *argument* rather than baked into the translatable string itself: the
+// actual key bound in `onKeyDown` below is identical regardless of UI
+// language, so it must never be something a translation could alter.
+const TOOLBAR_SHORTCUTS_MAC = {
+  presentationMode: "⌥⌘P",
+  zoomInButton: "⌘=",
+  zoomOutButton: "⌘-",
+  downloadButton: "⌘S",
+  secondaryDownload: "⌘S",
+  printButton: "⌘P",
+  secondaryPrint: "⌘P",
+  pageRotateCw: "R",
+  pageRotateCcw: "Shift+R",
+  cursorSelectTool: "S",
+  cursorHandTool: "H",
+  viewsManagerToggleButton: "F4",
+  viewFindButton: "⌘F",
+  findNextButton: "⌘G",
+  findPreviousButton: "⇧⌘G",
+  pageNumber: "⌥⌘G",
+  previous: "P / K",
+  next: "N / J",
+};
+const TOOLBAR_SHORTCUTS_OTHER = {
+  ...TOOLBAR_SHORTCUTS_MAC,
+  presentationMode: "Ctrl+Alt+P",
+  zoomInButton: "Ctrl+=",
+  zoomOutButton: "Ctrl+-",
+  downloadButton: "Ctrl+S",
+  secondaryDownload: "Ctrl+S",
+  printButton: "Ctrl+P",
+  secondaryPrint: "Ctrl+P",
+  viewFindButton: "Ctrl+F",
+  findNextButton: "Ctrl+G",
+  findPreviousButton: "Ctrl+Shift+G",
+  pageNumber: "Ctrl+Alt+G",
+};
+
+function setToolbarShortcutL10nArgs() {
+  const shortcuts = FeatureTest.platform.isMac
+    ? TOOLBAR_SHORTCUTS_MAC
+    : TOOLBAR_SHORTCUTS_OTHER;
+  for (const [elementId, shortcut] of Object.entries(shortcuts)) {
+    document
+      .getElementById(elementId)
+      ?.setAttribute("data-l10n-args", JSON.stringify({ shortcut }));
+  }
+}
+
 const ViewOnLoad = {
   UNKNOWN: -1,
   PREVIOUS: 0, // Default value.
@@ -255,6 +306,7 @@ const PDFViewerApplication = {
     document.getElementsByTagName("html")[0].dir = this.l10n.getDirection();
     // Connect Fluent, when necessary, and translate what we already have.
     if (typeof PDFJSDev === "undefined" || !PDFJSDev.test("MOZCENTRAL")) {
+      setToolbarShortcutL10nArgs();
       this.l10n.translate(appConfig.appContainer || document.documentElement);
     }
 

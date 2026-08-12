@@ -4,16 +4,22 @@
 
 ## Main toolbar buttons (tooltips and alt text for images)
 
-pdfjs-previous-button =
-    .title = Previous Page
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-previous-button1 =
+    .title = Previous Page ({ $shortcut })
 pdfjs-previous-button-label = Previous
-pdfjs-next-button =
-    .title = Next Page
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-next-button1 =
+    .title = Next Page ({ $shortcut })
 pdfjs-next-button-label = Next
 
 # .title: Tooltip for the pageNumber input.
-pdfjs-page-input =
-    .title = Page
+# Variables:
+#   $shortcut (String) - the keyboard shortcut that focuses this field, supplied by the code (not translatable, see app.js)
+pdfjs-page-input1 =
+    .title = Page ({ $shortcut })
 
 # Variables:
 #   $pagesCount (Number) - the total number of pages in the document
@@ -25,25 +31,35 @@ pdfjs-of-pages = of { $pagesCount }
 #   $pagesCount (Number) - the total number of pages in the document
 pdfjs-page-of-pages = ({ $pageNumber } of { $pagesCount })
 
-pdfjs-zoom-out-button =
-    .title = Zoom Out
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-zoom-out-button1 =
+    .title = Zoom Out ({ $shortcut })
 pdfjs-zoom-out-button-label = Zoom Out
-pdfjs-zoom-in-button =
-    .title = Zoom In
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-zoom-in-button1 =
+    .title = Zoom In ({ $shortcut })
 pdfjs-zoom-in-button-label = Zoom In
 pdfjs-zoom-select =
     .title = Zoom
-pdfjs-presentation-mode-button =
-    .title = Switch to Presentation Mode
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-presentation-mode-button1 =
+    .title = Switch to Presentation Mode ({ $shortcut })
 pdfjs-presentation-mode-button-label = Presentation Mode
 pdfjs-open-file-button =
     .title = Open File
 pdfjs-open-file-button-label = Open
-pdfjs-print-button =
-    .title = Print
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-print-button1 =
+    .title = Print ({ $shortcut })
 pdfjs-print-button-label = Print
-pdfjs-save-button =
-    .title = Save
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-save-button1 =
+    .title = Save ({ $shortcut })
 pdfjs-save-button-label = Save
 
 # Used in Firefox for Android as a tooltip for the download button (“download” is a verb).
@@ -70,17 +86,25 @@ pdfjs-first-page-button-label = Go to First Page
 pdfjs-last-page-button =
     .title = Go to Last Page
 pdfjs-last-page-button-label = Go to Last Page
-pdfjs-page-rotate-cw-button =
-    .title = Rotate Clockwise
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-page-rotate-cw-button1 =
+    .title = Rotate Clockwise ({ $shortcut })
 pdfjs-page-rotate-cw-button-label = Rotate Clockwise
-pdfjs-page-rotate-ccw-button =
-    .title = Rotate Counterclockwise
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-page-rotate-ccw-button1 =
+    .title = Rotate Counterclockwise ({ $shortcut })
 pdfjs-page-rotate-ccw-button-label = Rotate Counterclockwise
-pdfjs-cursor-text-select-tool-button =
-    .title = Enable Text Selection Tool
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-cursor-text-select-tool-button1 =
+    .title = Enable Text Selection Tool ({ $shortcut })
 pdfjs-cursor-text-select-tool-button-label = Text Selection Tool
-pdfjs-cursor-hand-tool-button =
-    .title = Enable Hand Tool
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-cursor-hand-tool-button1 =
+    .title = Enable Hand Tool ({ $shortcut })
 pdfjs-cursor-hand-tool-button-label = Hand Tool
 pdfjs-scroll-page-button =
     .title = Use Page Scrolling
@@ -183,8 +207,10 @@ pdfjs-printing-not-ready = Warning: The PDF is not fully loaded for printing.
 pdfjs-current-outline-item-button =
     .title = Find Current Outline Item
 pdfjs-current-outline-item-button-label = Current Outline Item
-pdfjs-findbar-button =
-    .title = Find in Document
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-findbar-button1 =
+    .title = Find in Document ({ $shortcut })
 pdfjs-findbar-button-label = Find
 pdfjs-additional-layers = Additional Layers
 
@@ -211,11 +237,15 @@ pdfjs-thumb-page-checkbox1 =
 pdfjs-find-input =
     .title = Find
     .placeholder = Find in document…
-pdfjs-find-previous-button =
-    .title = Find the previous occurrence of the phrase
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-find-previous-button1 =
+    .title = Find the previous occurrence of the phrase ({ $shortcut })
 pdfjs-find-previous-button-label = Previous
-pdfjs-find-next-button =
-    .title = Find the next occurrence of the phrase
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-find-next-button1 =
+    .title = Find the next occurrence of the phrase ({ $shortcut })
 pdfjs-find-next-button-label = Next
 pdfjs-find-highlight-checkbox = Highlight All
 pdfjs-find-match-case-checkbox-label = Match Case
@@ -691,8 +721,10 @@ pdfjs-editor-add-comment-button =
 ##  - layers.
 ## The thumbnails view is used to edit the pdf: remove/insert pages, ...
 
-pdfjs-toggle-views-manager-button1 =
-    .title = Manage pages
+# Variables:
+#   $shortcut (String) - the keyboard shortcut for this action, supplied by the code (not translatable, see app.js)
+pdfjs-toggle-views-manager-button2 =
+    .title = Manage pages ({ $shortcut })
 pdfjs-toggle-views-manager-notification-button =
     .title = Toggle Sidebar (document contains thumbnails/outline/attachments/layers)
 pdfjs-toggle-views-manager-button1-label = Manage pages
